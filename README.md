@@ -1,13 +1,15 @@
 ## Hi 👋, I'm Muhammad Saim Raza  
-Frontend Developer | React & Next.js
+Full-Stack Developer | React.js, Next.js
 
-I’m a Mid-level Frontend Developer with 3+ years of experience building responsive, production-ready web applications using React, Next.js, and modern JavaScript. I enjoy creating clean UI, scalable components, and real-world systems for clients.
+I'm a Full-Stack Developer with 3+ years of experience building responsive websites and web applications for real clients. I also work with AI-assisted development, using AI tools to explore ideas, solve problems, prototype features, and speed up development when it makes sense for the project.
 
-### Tech Stack
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript  
+# Tech Stack:
+- **Frontend:** HTML5, CSS3, Responsive Design, Cross-Browser Compatibility, JavaScript (ES6+), TypeScript  
 - **Frameworks:** React.js, Next.js, Vue.js  
 - **Styling:** Tailwind CSS, Bootstrap, Ant Design  
-- **Tools:** Git, GitHub, Figma, Vercel, Netlify  
+- **Tools:** GitHub, Figma, Jest (Basic), Vercel, Netlify
+- **Automation & Low-Code:** n8n, AI Chatbots, Workflow Automation, API Integrations
+- **Backend:** Node.js, Express.js, MongoDB, MySQL, PHP, Python, Supabase, Firebase
 
 ### Portfolio
 🌐 https://msaimraza.vercel.app
@@ -18,7 +20,12 @@ I’m a Mid-level Frontend Developer with 3+ years of experience building respon
 
 ---
 
-### GitHub Stats
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=msaimraz&show_icons=true&theme=react" />
-</p>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=msaimraz&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=msaimraz&theme=dark&hide_border=false)<br/>
+
+---
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
